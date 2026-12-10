@@ -195,8 +195,7 @@
           "D": "HDV can only infect with HBV present, and nothing here indicates HBV coinfection.",
           "E": "CMV hepatitis occurs mainly in immunocompromised or perinatal settings, not after ingesting contaminated water in a healthy traveler."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "viral-hepatitis-clinical-006",
@@ -470,8 +469,7 @@
           "D": "HCV is bloodborne and tends to be chronic; it is not the classic pregnancy-associated fulminant hepatitis.",
           "E": "HDV requires HBV and is not the fecal–oral pregnancy-associated virus; the traveler's exposure fits HEV."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "viral-hepatitis-clinical-013",
@@ -746,8 +744,7 @@
           "D": "Serum sickness–like syndrome is a hepatitis B–associated presentation, not the cryoglobulinemic vasculitis of HCV.",
           "E": "Porphyria cutanea tarda is an HCV-associated skin finding but does not explain cold-precipitating immunoglobulins with vasculitis and glomerulonephritis."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "viral-hepatitis-clinical-020",
@@ -1004,8 +1001,7 @@
       "tags": [
         "labs",
         "diagnosis"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "hepatic-abscesses-flukes-004",
@@ -1097,8 +1093,7 @@
       "tags": [
         "amebic",
         "treatment"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "hepatic-abscesses-flukes-006",
@@ -1190,8 +1185,7 @@
         "fluke",
         "clonorchis",
         "cholangiocarcinoma"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "hepatic-abscesses-flukes-008",
@@ -1605,8 +1599,7 @@
         "amebic",
         "pyogenic",
         "comparison"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "hepatic-abscesses-flukes-017",
@@ -2026,8 +2019,7 @@
         "chain-termination",
         "mechanism",
         "HBV"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "hepatitis-bc-drugs-006",
@@ -2215,8 +2207,7 @@
         "ledipasvir",
         "daclatasvir",
         "mechanism"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "hepatitis-bc-drugs-010",
@@ -2263,8 +2254,7 @@
         "HBV",
         "HCV",
         "co-infection"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "hepatitis-bc-drugs-011",
@@ -2311,8 +2301,7 @@
         "adverse-effect",
         "edema",
         "HBV"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "hepatitis-bc-drugs-012",

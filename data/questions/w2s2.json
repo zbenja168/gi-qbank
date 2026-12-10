@@ -185,8 +185,7 @@
         "heme regulation",
         "feedback inhibition",
         "ALAS1"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "porphyrins-iron-homeostasis-005",
@@ -555,8 +554,7 @@
         "conjugation",
         "UDPGT",
         "hepatocyte"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "porphyrins-iron-homeostasis-013",
@@ -602,8 +600,7 @@
         "Gilbert syndrome",
         "unconjugated hyperbilirubinemia",
         "UGT1A1"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "porphyrins-iron-homeostasis-014",
@@ -834,8 +831,7 @@
         "kernicterus",
         "unconjugated bilirubin",
         "blood-brain barrier"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "porphyrins-iron-homeostasis-019",
@@ -1116,8 +1112,7 @@
         "budd-chiari",
         "caudate-lobe",
         "imaging"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "benign-liver-disease-003",
@@ -1259,8 +1254,7 @@
         "autoimmune-hepatitis",
         "interface-hepatitis",
         "histology"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "benign-liver-disease-006",
@@ -1355,8 +1349,7 @@
         "PSC",
         "MRCP",
         "IBD"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "benign-liver-disease-008",
@@ -1403,8 +1396,7 @@
         "acetaminophen",
         "NAPQI",
         "zone-3"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "benign-liver-disease-009",

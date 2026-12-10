@@ -39,8 +39,7 @@
           "D": "Segmentation waves are rhythmic phasic contractions driven by discrete electrical events, the opposite of sustained tonic tone.",
           "E": "Accelerating gastric emptying requires phasic antral contractions; tonic sphincter tone actually restrains flow."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "digestive-motility-002",
@@ -393,8 +392,7 @@
           "C": "Compartmental barriers are held by tonic contraction, not by mixing segments.",
           "D": "Fecal expulsion involves colonic mass movements and the defecation reflex, not small-bowel segmentation."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "digestive-motility-011",
@@ -668,8 +666,7 @@
           "D": "Segmentation predominates postprandially for absorption, whereas the MMC operates during fasting.",
           "E": "Haustral shuttling is a colonic mixing pattern, not the interdigestive sweep of the stomach and small intestine."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "digestive-motility-018",
@@ -786,8 +783,7 @@
           "D": "Erythromycin's prokinetic effect is via motilin receptors, not direct muscarinic agonism.",
           "E": "5-HT4 agonism describes other prokinetics; erythromycin acts at the motilin receptor."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "neural-control-of-the-gi-system-enteric-nervous-system-001",
@@ -866,8 +862,7 @@
           "D": "Segmentation is a motility pattern controlled by the myenteric plexus.",
           "E": "Contraction of the muscularis externa is driven by the myenteric plexus."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "neural-control-of-the-gi-system-enteric-nervous-system-003",
@@ -1064,8 +1059,7 @@
           "D": "CCK is released by duodenal I cells and acts mainly on pancreas, gallbladder, and vagal afferents.",
           "E": "Secretin is released by duodenal S cells in response to acid."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "neural-control-of-the-gi-system-enteric-nervous-system-008",
@@ -1182,8 +1176,7 @@
           "C": "Sympathetic activity does reduce secretion but contracts sphincters rather than relaxing them.",
           "D": "Sympathetic activity reduces secretion but also reduces motility rather than leaving it unchanged."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "neural-control-of-the-gi-system-enteric-nervous-system-011",
@@ -1417,8 +1410,7 @@
           "C": "Gastrin contributes, but the cephalic phase requires vagal neural input, not gastrin alone.",
           "D": "CCK is an intestinal-phase hormone, not the initiator of the cephalic phase."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "neural-control-of-the-gi-system-enteric-nervous-system-017",
@@ -1888,8 +1880,7 @@
           "D": "K+ recycling maintains pump substrate and does not alter blood pH.",
           "E": "Carbonic anhydrase is active, not inhibited, and supplies the HCO3- that is exported."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "gastric-secretion-and-the-parietal-cell-009",
@@ -2241,8 +2232,7 @@
           "D": "Reduced lipase affects fat, not protein, digestion.",
           "E": "Somatostatin changes regulate acid secretion but do not directly block protein digestion."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "gastric-secretion-and-the-parietal-cell-018",
@@ -2281,8 +2271,7 @@
           "C": "Vitamin D absorption is not tied to parietal cell secretion.",
           "D": "Vitamin K absorption depends on bile, not intrinsic factor."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "gastric-secretion-and-the-parietal-cell-019",
@@ -2360,8 +2349,7 @@
           "D": "Pepsinogen secretion is not the protective function NSAIDs impair.",
           "E": "Intrinsic factor output is unrelated to NSAID-induced mucosal injury."
         }
-      },
-      "hy": true
+      }
     }
   ]
 }

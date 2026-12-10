@@ -198,8 +198,7 @@
           "C": "A skip lesion is a gross pattern of discontinuous involvement, not a microscopic gland finding.",
           "E": "Transmural inflammation refers to full-thickness wall involvement, not neutrophils within crypt lumens."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "inflammatory-bowel-disease-006",
@@ -238,8 +237,7 @@
           "D": "Primary sclerosing cholangitis is a hepatobiliary complication, unrelated to acute colonic dilation.",
           "E": "A diverticular abscess causes focal pain and a walled-off collection, not diffuse toxic dilation of the colon."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "inflammatory-bowel-disease-007",
@@ -395,8 +393,7 @@
           "C": "Struvite stones form with urea-splitting organism infections, not enteric hyperoxaluria.",
           "E": "Uric acid stones form in acidic urine with hyperuricemia, not from bile acid/fat malabsorption."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "inflammatory-bowel-disease-011",
@@ -513,8 +510,7 @@
           "C": "Screening at 5 years is earlier than the guideline threshold in the brick.",
           "D": "Waiting 10 years is later than the recommended 8-year start."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "inflammatory-bowel-disease-014",
@@ -865,8 +861,7 @@
           "D": "Hepatic CYP3A4 metabolism is relevant to budesonide, not azo-bond cleavage.",
           "E": "Brush-border peptidases act on peptides and do not liberate 5-ASA from the azo compound."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "pharmacologic-agents-for-inflammatory-bowel-disease-003",
@@ -983,8 +978,7 @@
           "D": "Budesonide is not dependent on colonic bacterial activation like sulfasalazine.",
           "E": "Calcineurin inhibition is the mechanism of cyclosporine, not budesonide."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "pharmacologic-agents-for-inflammatory-bowel-disease-006",
@@ -1377,8 +1371,7 @@
           "C": "The IL-12/23 p40 subunit is targeted by ustekinumab.",
           "D": "Janus kinase is inhibited by tofacitinib."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "pharmacologic-agents-for-inflammatory-bowel-disease-016",
@@ -1456,8 +1449,7 @@
           "C": "Janus kinase is inhibited by tofacitinib.",
           "E": "Calcineurin is inhibited by cyclosporine."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "pharmacologic-agents-for-inflammatory-bowel-disease-018",
@@ -1732,8 +1724,7 @@
           "D": "Caseating granulomas occur in infections such as tuberculosis, not caustic injury.",
           "E": "Fibrinoid necrosis affects vessel walls in immune-mediated disease."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "traumatic-and-mechanical-gi-injuries-005",
@@ -1812,8 +1803,7 @@
           "C": "Diagnostic peritoneal lavage has largely been replaced by CT and ultrasound.",
           "E": "The left lateral decubitus film is used only to detect free air when a patient cannot stand."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "traumatic-and-mechanical-gi-injuries-007",
@@ -1852,8 +1842,7 @@
           "C": "MRI is too slow and impractical for an unstable trauma patient.",
           "D": "Barium contrast studies are contraindicated when perforation is suspected."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "traumatic-and-mechanical-gi-injuries-008",
@@ -2009,8 +1998,7 @@
           "D": "Costovertebral tenderness localizes to the renal angle and suggests renal pathology.",
           "E": "Referred shoulder pain (Kehr sign) indicates diaphragmatic irritation, not release pain."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "traumatic-and-mechanical-gi-injuries-012",

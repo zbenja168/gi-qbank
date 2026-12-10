@@ -185,8 +185,7 @@
         "histology",
         "MASH",
         "Mallory-bodies"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "masld-005",
@@ -277,8 +276,7 @@
       "tags": [
         "risk-factors",
         "metabolic-syndrome"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "masld-007",
@@ -646,8 +644,7 @@
         "management",
         "case-vignette",
         "diabetes-control"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "masld-015",
@@ -692,8 +689,7 @@
       "tags": [
         "clinical-presentation",
         "asymptomatic"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "masld-016",
@@ -1015,8 +1011,7 @@
         "steatosis",
         "staging",
         "reversible"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "alcohol-liver-disease-002",
@@ -1108,8 +1103,7 @@
         "Mallory-bodies",
         "histology",
         "steatohepatitis"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "alcohol-liver-disease-004",
@@ -1203,8 +1197,7 @@
         "Maddrey",
         "corticosteroids",
         "management"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "alcohol-liver-disease-006",
@@ -1296,8 +1289,7 @@
         "stellate-cells",
         "fibrosis",
         "cirrhosis-pathogenesis"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "alcohol-liver-disease-008",
@@ -1991,8 +1983,7 @@
         "CYP2E1",
         "MEOS",
         "enzyme induction"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "hepatic-ethanol-metabolism-003",
@@ -2177,8 +2168,7 @@
         "disulfiram",
         "ALDH",
         "aversion therapy"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "hepatic-ethanol-metabolism-007",
@@ -2502,8 +2492,7 @@
         "lactic acidosis",
         "ketoacidosis",
         "anion gap"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "hepatic-ethanol-metabolism-014",
@@ -2779,8 +2768,7 @@
         "steatosis",
         "mechanisms",
         "fatty liver"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "hepatic-ethanol-metabolism-020",
@@ -2872,8 +2860,7 @@
         "wilson",
         "genetics",
         "ATP7B"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "inherited-metabolic-liver-002",
@@ -3203,8 +3190,7 @@
         "iron-studies",
         "TIBC",
         "ferritin"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "inherited-metabolic-liver-009",
@@ -3250,8 +3236,7 @@
         "hemochromatosis",
         "bronze-diabetes",
         "clinical"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "inherited-metabolic-liver-010",
@@ -3298,8 +3283,7 @@
         "PiZZ",
         "PAS-globules",
         "pathogenesis"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "inherited-metabolic-liver-011",
@@ -3907,8 +3891,7 @@
         "ascites",
         "SAAG",
         "diagnosis"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "cirrhosis-portal-hypertension-004",
@@ -4047,8 +4030,7 @@
         "encephalopathy",
         "lactulose",
         "management"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "cirrhosis-portal-hypertension-007",
@@ -4186,8 +4168,7 @@
         "thrombocytopenia",
         "splenomegaly",
         "portal-hypertension"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "cirrhosis-portal-hypertension-010",
@@ -4464,8 +4445,7 @@
         "stigmata",
         "estrogen",
         "clinical-signs"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "cirrhosis-portal-hypertension-016",

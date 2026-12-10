@@ -184,8 +184,7 @@
         "acute cholecystitis",
         "Murphy sign",
         "physical exam"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "biliary-noninfectious-005",
@@ -325,8 +324,7 @@
         "severe cholangitis",
         "ERCP",
         "management"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "biliary-noninfectious-008",
@@ -650,8 +648,7 @@
         "primary biliary cholangitis",
         "antimitochondrial antibody",
         "intrahepatic cholestasis"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "biliary-noninfectious-015",
@@ -790,8 +787,7 @@
         "intrahepatic cholestasis",
         "extrahepatic cholestasis",
         "imaging"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "biliary-noninfectious-018",
@@ -975,8 +971,7 @@
         "hemangioma",
         "imaging",
         "benign"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "hepatobiliary-neoplasms-002",
@@ -1068,8 +1063,7 @@
         "adenoma",
         "oral-contraceptives",
         "benign"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "hepatobiliary-neoplasms-004",
@@ -1301,8 +1295,7 @@
         "HCC",
         "risk-factors",
         "hepatitis"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "hepatobiliary-neoplasms-009",
@@ -1394,8 +1387,7 @@
         "cholangiocarcinoma",
         "PSC",
         "risk-factors"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "hepatobiliary-neoplasms-011",
@@ -1996,8 +1988,7 @@
         "physical exam",
         "rigidity",
         "signs"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "peritonitis-004",
@@ -2089,8 +2080,7 @@
         "SBP",
         "treatment",
         "cefotaxime"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "peritonitis-006",
@@ -2275,8 +2265,7 @@
         "peritoneal carcinomatosis",
         "omental caking",
         "malignancy"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "peritonitis-010",
@@ -2414,8 +2403,7 @@
         "dialysis peritonitis",
         "microbiology",
         "Staphylococcus"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "peritonitis-013",
