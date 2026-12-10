@@ -198,8 +198,7 @@
           "D": "Bacteroides fragilis is an anaerobe of the colon and appendix, not the classic biliary isolate.",
           "E": "Lactobacillus is a beneficial gram-positive organism, not a cause of biliary infection."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "normal-gi-flora-006",
@@ -316,8 +315,7 @@
           "D": "IgE mediates allergic and antiparasitic responses, not mucosal immune exclusion.",
           "E": "IgD is a B-cell surface receptor with no role in mucosal immune exclusion."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "normal-gi-flora-009",
@@ -629,8 +627,7 @@
           "D": "Dysbiosis is an imbalance of flora, not simply stable asymptomatic colonization.",
           "E": "Sepsis is a systemic inflammatory response to infection, not asymptomatic colonization."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "normal-gi-flora-017",
@@ -786,8 +783,7 @@
           "D": "Bacteroides is one of the species eliminated by the antibiotic, not the overgrowing organism.",
           "E": "Lactobacillus is also eliminated by broad-spectrum antibiotics rather than overgrowing."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "gi-mucosal-immunity-and-immune-failures-001",
@@ -1140,8 +1136,7 @@
           "D": "Gastric acidification is an innate host barrier, not a function of the commensal flora.",
           "E": "Tight junction formation is an epithelial property, not provided by the microbiota."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "gi-mucosal-immunity-and-immune-failures-010",
@@ -1220,8 +1215,7 @@
           "D": "Albumin is a serum/food protein not implicated in celiac pathogenesis here.",
           "E": "Fructose malabsorption is a carbohydrate issue, not immune loss of tolerance to gliadin."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "gi-mucosal-immunity-and-immune-failures-012",
@@ -1260,8 +1254,7 @@
           "D": "Continuous ulceration with crypt abscesses beginning in the rectum describes ulcerative colitis, not celiac disease.",
           "E": "Goblet cell hyperplasia with mucus plugging is not the described celiac histology."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "gi-mucosal-immunity-and-immune-failures-013",
@@ -1300,8 +1293,7 @@
           "D": "Pseudomembranous colitis follows antibiotics and shows pseudomembranes, not granulomas.",
           "E": "Tropical sprue is a malabsorptive small-bowel disorder, not transmural granulomatous disease."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "gi-mucosal-immunity-and-immune-failures-014",
@@ -1613,8 +1605,7 @@
           "D": "Tissue penetration is not the trade-off the brick attributes to broad-spectrum use.",
           "E": "Speed of effect is not listed among the drawbacks of broad coverage."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "antibiotic-spectrum-for-gi-infections-002",
@@ -1692,8 +1683,7 @@
           "C": "Ampicillin is the drug of choice for Listeria, not for resistant Campylobacter.",
           "E": "Metronidazole targets anaerobes and C. difficile, not Campylobacter enteritis."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "antibiotic-spectrum-for-gi-infections-004",
@@ -1771,8 +1761,7 @@
           "C": "Fluoroquinolones do not treat CDI and can precipitate it.",
           "E": "Ceftriaxone does not treat CDI and broad cephalosporin use is a risk factor for it."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "antibiotic-spectrum-for-gi-infections-006",
@@ -1929,8 +1918,7 @@
           "D": "Immediate allergic reactions are not the brick's stated reason to avoid antibiotics in STEC.",
           "E": "Resistance selection is a general concern but not the specific STEC reasoning about toxin release and HUS."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "antibiotic-spectrum-for-gi-infections-010",

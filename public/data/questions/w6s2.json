@@ -202,8 +202,7 @@
           "D": "Topical ointments and suppositories do not shrink hemorrhoidal tissue and would not relieve severe pain from an acute thrombosis.",
           "E": "Lateral internal sphincterotomy treats chronic anal fissures refractory to medical therapy, not thrombosed external hemorrhoids."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "anorectal-anatomy-hemorrhoids-006",
@@ -283,8 +282,7 @@
           "D": "Grade IV is correctly defined, but his prolapse is reducible with his finger, so it is not irreducible.",
           "E": "This pairs the wrong definition with grade III; irreducible prolapse is grade IV."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "anorectal-anatomy-hemorrhoids-008",
@@ -404,8 +402,7 @@
           "D": "Correct. Rubber band ligation is the most effective office procedure for symptomatic internal hemorrhoids refractory to conservative measures.",
           "E": "There is no infection here; antibiotics have no role in hemorrhoidal bleeding."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "anorectal-anatomy-hemorrhoids-011",
@@ -525,8 +522,7 @@
           "D": "Topical products do not shrink hemorrhoidal tissue and do nothing to evaluate the alarm features present here.",
           "E": "Operative hemorrhoidectomy is reserved for grade III–IV or refractory mixed disease and does not address the need for diagnostic evaluation."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "anorectal-anatomy-hemorrhoids-014",
@@ -646,8 +642,7 @@
           "D": "The levator ani forms the pelvic floor at the anorectal junction and its motor supply does not mediate perianal cutaneous pain.",
           "E": "Visceral afferents above the dentate line do not transmit sharp pain, which is why internal hemorrhoids bleed painlessly."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "anorectal-anatomy-hemorrhoids-017",
@@ -887,8 +882,7 @@
           "D": "Correct: about 85% of anal fissures occur in the posterior midline, the zone with the poorest anal canal blood supply.",
           "E": "Fissures are focal tears of the anoderm below the dentate line, not circumferential lesions at the dentate line."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "anal-fissure-abscess-fistula-003",
@@ -928,8 +922,7 @@
           "D": "A topical antibiotic addresses neither the sphincter spasm nor the ischemia responsible for non-healing; fissures are not primarily infectious.",
           "E": "Correct: topical calcium channel blockers such as nifedipine relax the internal sphincter spasm that impairs fissure healing."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "anal-fissure-abscess-fistula-004",
@@ -1171,8 +1164,7 @@
           "D": "Perianal abscesses arise locally from obstructed anal glands rather than from bloodborne seeding of the ischioanal fat.",
           "E": "Sexually transmitted organisms cause infectious proctitis with anorectal pain, tenesmus, and mucopurulent discharge, not cryptoglandular abscess formation."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "anal-fissure-abscess-fistula-010",
@@ -1212,8 +1204,7 @@
           "D": "A thrombosed external hemorrhoid is an acutely painful bluish lump at the anal verge and does not drain pus chronically.",
           "E": "Correct: a chronic tract with persistent drainage from a small opening near the anus after an abscess is fistula-in-ano."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "anal-fissure-abscess-fistula-011",
@@ -1413,8 +1404,7 @@
           "D": "Hemorrhoidectomy is for grade III-IV or mixed hemorrhoidal disease refractory to less invasive treatment, not for a fissure.",
           "E": "Removing the sentinel tag does not address the internal sphincter spasm and ischemia that prevent fissure healing."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "anal-fissure-abscess-fistula-016",
@@ -1654,8 +1644,7 @@
           "D": "A perianal abscess causes constant, throbbing perianal pain with swelling, erythema, and often a fluctuant mass or focal firmness, none of which is described.",
           "E": "Prolapsing internal hemorrhoids cause painless bright red bleeding and protruding mucosa-covered tissue, not painful mucopurulent discharge."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "proctitis-pruritus-ani-002",
@@ -1938,8 +1927,7 @@
           "D": "Oral antibiotics have no role; no bacterial infection has been identified, and antibiotics do not address the itch-scratch cycle.",
           "E": "Surgical excision of perianal skin is not a treatment for pruritus ani; surgery in this region is directed at abscesses, fistulas, fissures, or hemorrhoids."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "proctitis-pruritus-ani-009",
@@ -2379,8 +2367,7 @@
           "D": "Correct: Chlamydia trachomatis is a common cause of infectious proctitis and is detected by nucleic acid amplification testing.",
           "E": "Clostridioides difficile is not among the recognized pathogens of infectious proctitis in this setting."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "proctitis-pruritus-ani-020",
@@ -2620,8 +2607,7 @@
           "D": "Chloride secretion moves water into the lumen and, when excessive, causes secretory diarrhea.",
           "E": "The colon both absorbs and secretes potassium depending on luminal and hormonal conditions, but potassium secretion does not drive net water absorption."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "colonic-absorption-motility-006",
@@ -3103,8 +3089,7 @@
           "D": "The rectoanal inhibitory reflex is relaxation of the internal anal sphincter in response to rectal distension.",
           "E": "Ileocecal valve relaxation governs entry of chyme into the cecum, not propulsion through the transverse and descending colon."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "colonic-absorption-motility-018",
@@ -3144,8 +3129,7 @@
           "D": "Correct: gastric distension triggers the gastrocolic reflex, increasing colonic motility and initiating mass movements.",
           "E": "External anal sphincter relaxation is a voluntary final step of defecation, not the reflex increase in colonic motility that creates the urge."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "colonic-absorption-motility-019",
@@ -3185,8 +3169,7 @@
           "D": "Haustral contractions mix colonic contents and do not control anal canal pressure.",
           "E": "Gastrin enhances ileal motility and amplifies the gastrocolic reflex; it does not mediate sphincter relaxation on rectal distension."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "colonic-absorption-motility-020",
@@ -3386,8 +3369,7 @@
           "D": "Correct: the pudendal nerve (S2-S4) supplies the skeletal-muscle external anal sphincter and mediates voluntary squeeze.",
           "E": "The myenteric plexus mediates the intrinsic reflex that relaxes the internal sphincter and is not under voluntary control."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "defecation-continence-005",
@@ -3549,8 +3531,7 @@
           "D": "An exaggerated gastrocolic reflex would produce postprandial urgency, not passive soiling that the patient does not perceive.",
           "E": "Reduced mass movements slow transit and produce hard, infrequent stools rather than leakage."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "defecation-continence-009",
@@ -3830,8 +3811,7 @@
           "D": "Correct: rectal distension producing internal anal sphincter relaxation is the rectoanal inhibitory reflex.",
           "E": "The Valsalva maneuver is a voluntary increase in intra-abdominal pressure that assists expulsion, not a response to balloon distension."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "defecation-continence-016",

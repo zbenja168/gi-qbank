@@ -118,8 +118,7 @@
           "D": "B. cereus emetic illness fits vomiting but is classically linked to reheated fried rice, not cream pastries.",
           "E": "ETEC causes watery traveler's diarrhea, not a vomiting-predominant picnic outbreak."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "bacterial-infectious-diarrhea-004",
@@ -276,8 +275,7 @@
           "C": "Intravenous vancomycin does not reach the colonic lumen; vancomycin must be given orally for CDI.",
           "E": "Rifaximin is not first-line therapy for an initial episode of CDI."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "bacterial-infectious-diarrhea-008",
@@ -668,8 +666,7 @@
           "C": "Diarrhea does not typically cause hypernatremia with a respiratory acidosis.",
           "E": "The primary disturbance is potassium and bicarbonate loss, not hypocalcemia with alkalosis."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "bacterial-infectious-diarrhea-018",
@@ -747,8 +744,7 @@
           "C": "LT increases, not decreases, cAMP.",
           "E": "ETEC LT does not act through ryanodine-receptor calcium release."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "bacterial-infectious-diarrhea-020",
@@ -984,8 +980,7 @@
           "D": "Vibrio cholerae causes watery, not bloody, diarrhea.",
           "E": "Rotavirus causes watery, non-bloody diarrhea in this age group."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "infectious-diarrhea-invasive-bacterial-and-viral-causes-006",
@@ -1103,8 +1098,7 @@
           "D": "Fluoroquinolones are not standard therapy for Listeria.",
           "E": "Metronidazole targets anaerobes/protozoa, not Listeria."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "infectious-diarrhea-invasive-bacterial-and-viral-causes-009",
@@ -1143,8 +1137,7 @@
           "C": "ETEC causes traveler's diarrhea in developing regions, not closed-setting adult outbreaks.",
           "D": "Campylobacter causes bloody diarrhea after poultry, not this outbreak pattern."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "infectious-diarrhea-invasive-bacterial-and-viral-causes-010",
@@ -1183,8 +1176,7 @@
           "D": "Enteric adenovirus causes milder, prolonged diarrhea without strong winter seasonality.",
           "E": "Astrovirus causes milder disease and is a less common cause than rotavirus."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "infectious-diarrhea-invasive-bacterial-and-viral-causes-011",
@@ -1693,8 +1685,7 @@
           "D": "Cystoisospora oocysts are large (20-33 micrometer) and ellipsoidal, not small and round.",
           "E": "Trichuris is a helminth diagnosed by barrel-shaped eggs, not acid-fast oocysts."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "key-gi-parasites-and-amoebas-004",
@@ -1850,8 +1841,7 @@
           "D": "Cystoisosporiasis causes watery diarrhea with large acid-fast oocysts, not eggs with bipolar plugs.",
           "E": "Echinococcosis causes hepatic/pulmonary cysts, not an egg-passing intestinal infection with prolapse."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "key-gi-parasites-and-amoebas-008",
@@ -1890,8 +1880,7 @@
           "D": "Praziquantel treats flukes and most tapeworms, but not Trichuris and not the treatment of choice here.",
           "E": "Nitazoxanide is used for Cryptosporidium, not for whipworm."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "key-gi-parasites-and-amoebas-009",
@@ -1930,8 +1919,7 @@
           "C": "Trichuris is an intestinal nematode and does not form hepatic cysts.",
           "E": "Cryptosporidium is an intestinal coccidian and does not form hepatic cysts."
         }
-      },
-      "hy": true
+      }
     },
     {
       "id": "key-gi-parasites-and-amoebas-010",

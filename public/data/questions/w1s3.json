@@ -142,8 +142,7 @@
         "dysphagia",
         "structural",
         "cricopharyngeus"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "benign-esophageal-disorders-004",
@@ -190,8 +189,7 @@
         "hematemesis",
         "vomiting",
         "GI bleed"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "benign-esophageal-disorders-005",
@@ -238,8 +236,7 @@
         "Candida",
         "odynophagia",
         "immunocompromised"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "benign-esophageal-disorders-006",
@@ -663,8 +660,7 @@
         "esophageal rupture",
         "mediastinitis",
         "emergency"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "benign-esophageal-disorders-015",
@@ -1134,8 +1130,7 @@
         "H. pylori",
         "urease",
         "microbiology"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "peptic-ulcer-gastritis-003",
@@ -1180,8 +1175,7 @@
       "tags": [
         "duodenal ulcer",
         "clinical presentation"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "peptic-ulcer-gastritis-004",
@@ -1546,8 +1540,7 @@
         "complications",
         "bleeding",
         "gastroduodenal artery"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "peptic-ulcer-gastritis-012",
@@ -1684,8 +1677,7 @@
         "NSAIDs",
         "prostaglandin",
         "mechanism"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "peptic-ulcer-gastritis-015",
@@ -2194,8 +2186,7 @@
         "Warthin tumor",
         "smoking",
         "salivary gland"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "upper-gi-neoplasms-005",
@@ -2241,8 +2232,7 @@
         "esophageal adenocarcinoma",
         "Barrett",
         "GERD"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "upper-gi-neoplasms-006",
@@ -2334,8 +2324,7 @@
         "oral SCC",
         "management",
         "surgery"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "upper-gi-neoplasms-008",
@@ -2933,8 +2922,7 @@
         "esophageal cancer",
         "SCC vs adenocarcinoma",
         "epidemiology"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "gipic-046",
@@ -3446,8 +3434,7 @@
         "GIST",
         "interstitial cells of Cajal",
         "KIT"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "gastric-neoplasms-009",
@@ -3493,8 +3480,7 @@
         "GIST",
         "imatinib",
         "tyrosine kinase inhibitor"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "gastric-neoplasms-010",
@@ -3633,8 +3619,7 @@
         "hyperplastic polyp",
         "malignant potential",
         "size"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "gastric-neoplasms-013",
@@ -3726,8 +3711,7 @@
         "carcinogenesis",
         "Correa cascade",
         "intestinal metaplasia"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "gastric-neoplasms-015",
